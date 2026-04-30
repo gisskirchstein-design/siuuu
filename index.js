@@ -5,7 +5,7 @@ const app = express();
 app.get('/favicon.ico', (req, res) => res.status(204));
 
 const corsOptions = {
-    origin: ['https://tu-app-frontend.onrender.com','http://localhost:3000'],
+    origin: ['https://paec-frontened.onrender.com','http://localhost:3000'],
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     optionsSuccessStatus: 200 
